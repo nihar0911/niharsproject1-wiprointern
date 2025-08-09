@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced CRUD Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Advanced CRUD Application</h1>
+    </header>
+
+    <div class="container">
+        <div class="form-section">
+            <h3>developer:NIHAR S JAKHI</h3>
+            <h2 id="form-title">Add Record</h2>
+            <input type="text" id="name" placeholder="Enter Name">
+            <input type="email" id="email" placeholder="Enter Email">
+            <button onclick="saveData()">Save</button>
+        </div>
+
+        <div class="search-sort">
+            <input type="text" id="search" placeholder="Search by name..." onkeyup="searchData()">
+            <button onclick="sortData()">Sort by Name</button>
+        </div>
+
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
